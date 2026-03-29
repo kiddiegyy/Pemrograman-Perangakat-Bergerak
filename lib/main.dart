@@ -80,27 +80,56 @@ class DetailScreen extends StatelessWidget {
                 child: ListView(
                   scrollDirection: Axis.horizontal,
                   children: [
+                    // Gambar 1 — network
                     Padding(
                       padding: const EdgeInsets.all(4),
-                      child: Image.network(
-                        "https://media-cdn.tripadvisor.com/media/photo-m/1280/16/a9/33/43/liburan-di-farmhouse.jpg",
+                      child: ClipRRect(
+                        borderRadius: BorderRadius.circular(12),
+                        child: Image.network(
+                          "https://media-cdn.tripadvisor.com/media/photo-m/1280/16/a9/33/43/liburan-di-farmhouse.jpg",
+                          width: 120,
+                          fit: BoxFit.cover,
+                        ),
                       ),
                     ),
                     Padding(
                       padding: const EdgeInsets.all(4),
-                      child: Image.asset("assets/images/monkasel1.jpg"),
+                      child: ClipRRect(
+                        borderRadius: BorderRadius.circular(12),
+                        child: Image.asset(
+                          "assets/images/monkasel1.jpg",
+                          width: 120,
+                          fit: BoxFit.cover,
+                        ),
+                      ),
                     ),
                     Padding(
                       padding: const EdgeInsets.all(4),
-                      child: Image.asset("assets/images/monkasel2.jpg"),
+                      child: ClipRRect(
+                        borderRadius: BorderRadius.circular(12),
+                        child: Image.asset(
+                          "assets/images/monkasel2.jpg",
+                          width: 120,
+                          fit: BoxFit.cover,
+                        ),
+                      ),
                     ),
                     Padding(
                       padding: const EdgeInsets.all(4),
-                      child: Image.asset("assets/images/monkasel3.jpg"),
+                      child: ClipRRect(
+                        borderRadius: BorderRadius.circular(12),
+                        child: Image.asset(
+                          "assets/images/monkasel3.jpg",
+                          width: 120,
+                          fit: BoxFit.cover,
+                        ),
+                      ),
                     ),
                   ],
                 ),
               ),
+
+              const SizedBox(height: 16),
             ],
           ),
         ),
