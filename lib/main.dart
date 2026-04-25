@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+import 'provider/done_tourism_provider.dart';
 import 'main_screen.dart';
 
 void main() {
@@ -10,13 +12,14 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'Wisata Surabaya App',
-      theme: ThemeData(),
-      home: const MainScreen(),
-      debugShowCheckedModeBanner: false,
+    return ChangeNotifierProvider(
+      create: (context) => DoneTourismProvider(),
+      child: MaterialApp(
+        title: 'Wisata Surabaya',
+        theme: ThemeData(),
+        home: const MainScreen(),
+        debugShowCheckedModeBanner: false,
+      ),
     );
   }
 }
-
-
